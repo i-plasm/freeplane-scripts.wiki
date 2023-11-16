@@ -12,8 +12,10 @@ If you'd like to specify the viewer, follow these steps:
 1) Launch IntelliFlow and go to the configuration service (` Sketcher -> Configuration `). This will open the configuration text file ` sketcher-service-config.txt `. 
 
 2) Find the binary/command to your viewer (respecting upper and lower
-cases). For instance, for Microsoft Paint, the command is: `mspaint`. But if your environment
-does not have such command for your desired viewer, then you must specify the full path to the binary. For instance, the
+cases).  **Any viewer should work as long as it understands the syntax `[my_viewer_binary] [image_filepath]` for opening files.**
+
+    For instance, for Microsoft Paint, the command is: `mspaint`. But if your environment
+does not have such command for your desired viewer, then you must specify the full path to the binary. For example, the
 GIMP 2.10 binary in Windows might look like `C:\Program Files\GIMP 2\bin\gimp-2.10.exe`, and in
 MacOS it might look like `/Applications/Gimp-2.10.app/Contents/MacOS/gimp` 
 
