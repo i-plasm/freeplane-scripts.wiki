@@ -2,17 +2,24 @@
 
 **IMPORTANT: The [standalone](https://github.com/i-plasm/freeplane-scripts/blob/main/src/scripts/sketcher.groovy) Sketcher script is now superseded by the Sketcher service bundle within IntelliFlow - an intelligent service-provider menu for Freeplane -. Any updates and maintainance will go toward the Sketcher IntelliFlow service bundle. Get IntelliFlow here: https://github.com/i-plasm/freeplane-scripts/wiki/IntelliFlow-Updates. These instructions pertain to the Sketcher service bundle.**
 
-Sketcher supports user-defined templates that help customize how sketcher creates images from scratch. The original image files will **NOT** be modified, but simply copied. Users can add as many templates as desired, for instance:
+> :warning: **IMPORTANT! Recommended Template size: at least 50x50 px**
+
+Sketcher supports user-defined templates that help customize how sketcher creates images from scratch. The original image files will **NOT** be modified, but simply copied. 
+
+Users can add as many templates as desired, for instance:
 - for white background
 - for grey background
 - for grid paper
-- for a blank draw.io-editable image
+- for a draw.io-editable image
+
+![demo_templates_sketcher](https://github.com/i-plasm/freeplane-scripts/assets/144830522/c3e365ce-7bb9-4bf7-b9fc-ac10469f2788)
 
 For specifying template files, follow these steps:
 
 1) Launch IntelliFlow and go to the configuration service (` Sketcher -> Configuration `). This will open the configuration text file ` sketcher-service-config.txt `.
  
-2) Locate the image file to be used as template and copy its full path.
+2) Locate the image file to be used as template. Copy its full path.
+   > :warning: **IMPORTANT! Recommended Template size: it should not be a tiny image, at least 50x50 px, otherwise it might be not possible to refresh the image viewer in Freeplane**
 
 3) To add a template, insert the following line in your configuration file:
    - `template=<full_path_to_image_file>`
