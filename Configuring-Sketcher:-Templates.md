@@ -21,6 +21,8 @@ For specifying template files, follow these steps:
 4) Sketcher allows specifying a "main template", i.e the one that will be the default template. Simply insert the following line in your configuration file:
    - `main_template=<full_path_to_image_file>`
 
+5)  Save changes to the file.
+
 Example of a templates configuration:
 
 ~~~ ini
