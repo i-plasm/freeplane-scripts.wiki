@@ -2,10 +2,12 @@
 
 **IMPORTANT: The [standalone](https://github.com/i-plasm/freeplane-scripts/blob/main/src/scripts/sketcher.groovy) Sketcher script is now superseded by the Sketcher service bundle within IntelliFlow - an intelligent service-provider menu for Freeplane -. Any updates and maintainance will go toward the Sketcher IntelliFlow service bundle. Get IntelliFlow here: https://github.com/i-plasm/freeplane-scripts/wiki/IntelliFlow-Updates. These instructions pertain to the Sketcher service bundle.**
 
-You may or may not specify an image editor/viewer.
+You may or may not specify an image editor/viewer. 
+
+(*Note: if your viewer is **draw.io** please keep in these requirements: https://github.com/freeplane/freeplane/discussions/1496#discussioncomment-9479024*)
 
 If the viewer is not specified or can not be successfully used, then the script will open the
-image in the default image viewer.
+image a suggested viewer.
 
 If you'd like to specify the viewer, follow these steps:
 
