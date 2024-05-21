@@ -4,7 +4,8 @@
 
 You may or may not specify an image editor/viewer. 
 
-(*Note: if your viewer is **draw.io** please keep in these requirements: https://github.com/freeplane/freeplane/discussions/1496#discussioncomment-9479024*)
+> [!IMPORTANT]
+> **(draw.io)** if your viewer is **draw.io** please keep in mind these requirements: https://github.com/freeplane/freeplane/discussions/1496#discussioncomment-9479024
 
 If the viewer is not specified or can not be successfully used, then the script will open the
 image a suggested viewer.
