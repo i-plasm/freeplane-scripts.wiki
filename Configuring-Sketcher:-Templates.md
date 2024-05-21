@@ -4,6 +4,8 @@
 
 > :warning: **IMPORTANT! Recommended Template size: at least 50x50 px**
 
+> :warning: **(draw.io)** if your viewer is **draw.io** please keep in mind these requirements: https://github.com/freeplane/freeplane/discussions/1496#discussioncomment-9479024
+
 Sketcher supports user-defined templates that help customize how sketcher creates images from scratch. The original image files will **NOT** be modified, but simply copied. 
 
 Users can add as many templates as desired, for instance:
