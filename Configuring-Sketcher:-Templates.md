@@ -6,15 +6,19 @@
 
 > :warning: **(draw.io)** if your viewer is **draw.io** please keep in mind these requirements: https://github.com/freeplane/freeplane/discussions/1496#discussioncomment-9479024
 
+![demo_templates_sketcher](https://github.com/i-plasm/freeplane-scripts/assets/144830522/c3e365ce-7bb9-4bf7-b9fc-ac10469f2788)
+
 Sketcher supports user-defined templates that help customize how sketcher creates images from scratch. The original image files will **NOT** be modified, but simply copied. 
 
 Users can add as many templates as desired, for instance:
 - for white background
 - for grey background
 - for grid paper
-- for a draw.io-editable image
-
-![demo_templates_sketcher](https://github.com/i-plasm/freeplane-scripts/assets/144830522/c3e365ce-7bb9-4bf7-b9fc-ac10469f2788)
+- for a draw.io-editable image, e.g:
+  - A draw.io UML or Engineering or Network diagram
+  - A draw.io Business diagram or a Infographic or a Venn diagram
+  - A draw.io Flowchart
+  - ... or your own custom diagram or design
 
 For specifying template files, follow these steps:
 
