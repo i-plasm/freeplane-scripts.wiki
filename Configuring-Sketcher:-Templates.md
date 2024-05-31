@@ -26,6 +26,8 @@ For specifying template files, follow these steps:
  
 2) Locate the image file to be used as template. Copy its full path.
    > :warning: **IMPORTANT! Recommended Template size: it should not be a tiny image, at least 50x50 px, otherwise it might be not possible to refresh the image viewer in Freeplane**
+   >
+   > :warning: **(draw.io)** if your viewer is **draw.io** please keep in mind these requirements: https://github.com/freeplane/freeplane/discussions/1496#discussioncomment-9479024
 
 3) To add a template, insert the following line in your configuration file:
    - `template=<full_path_to_image_file>`
