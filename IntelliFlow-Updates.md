@@ -2,7 +2,7 @@ Get the latest version of the Prototype for IntelliFlow:
 
 (Latest version: v0.7.2 - Date: 2024-05-20)
 
-https://github.com/i-plasm/freeplane-scripts/blob/main/src/scripts/prototypeForIntelliflow.groovy
+[Download here](https://github.com/i-plasm/freeplane-scripts/blob/main/src/scripts/prototypeForIntelliflow.groovy)
 
 New in this version:
 
