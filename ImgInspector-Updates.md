@@ -2,7 +2,7 @@ Get the latest version of ImgInspector:
 
 (Latest update: 2024-08-05)
 
-https://github.com/i-plasm/freeplane-scripts/blob/main/src/scripts/freeplaneImgInspector.groovy
+[Download here](https://github.com/i-plasm/freeplane-scripts/blob/main/src/scripts/freeplaneImgInspector.groovy)
 
 New in this version:
 
