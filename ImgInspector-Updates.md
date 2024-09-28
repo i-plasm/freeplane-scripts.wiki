@@ -6,6 +6,7 @@ Get the latest version of ImgInspector:
 
 New in this version:
 
+- Sizing and positioning improvements
 - Bug fixes
   - glitches and misbehaviors affecting non-Windows OS
   - alternative icons as a workaround for icons issue on non-Windows OS
