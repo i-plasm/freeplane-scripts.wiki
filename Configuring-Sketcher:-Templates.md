@@ -4,7 +4,7 @@
 
 > :warning: **IMPORTANT! Recommended Template size: at least 50x50 px**
 
-> :warning: **(draw.io)** if your viewer is **draw.io** please keep in mind these requirements: https://github.com/freeplane/freeplane/discussions/1496#discussioncomment-9479024
+> :warning: **(draw.io)** IMPORTANT! if your viewer is **draw.io** please keep in mind these requirements: https://github.com/freeplane/freeplane/discussions/1496#discussioncomment-9479024
 
 ![demo_templates_sketcher](https://github.com/i-plasm/freeplane-scripts/assets/144830522/c3e365ce-7bb9-4bf7-b9fc-ac10469f2788)
 
@@ -27,7 +27,7 @@ For specifying template files, follow these steps:
 2) Locate the image file to be used as template. Copy its full path.
    > :warning: **IMPORTANT! Recommended Template size: it should not be a tiny image, at least 50x50 px, otherwise it might be not possible to refresh the image viewer in Freeplane**
    >
-   > :warning: **(draw.io)** if your viewer is **draw.io** please keep in mind these requirements: https://github.com/freeplane/freeplane/discussions/1496#discussioncomment-9479024
+   > :warning: **(draw.io)** IMPORTANT! if your viewer is **draw.io** please keep in mind these requirements: https://github.com/freeplane/freeplane/discussions/1496#discussioncomment-9479024
 
 3) To add a template, insert the following line in your configuration file:
    - `template=<full_path_to_image_file>`
